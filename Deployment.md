@@ -9,7 +9,7 @@ firebase init
 firebase deploy --only hosting
 ```
 
-## Not First Time
+## Old Times (Not first time)
 ```
 npm run build
 firebase deploy --only hosting
